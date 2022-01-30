@@ -1,0 +1,3 @@
+Welcome to the oss-repo-template wiki!
+
+I plan to work in the problem area of software and webpages design.The existing project that I am intersted in is Tempoture (https://observatory.rcos.io/projects/tempoture/tempoture-frontend/profile), Application that recommends music and creates playlists based on users’ music listening history and the weather of that day. This project uses my most familiar language python as the coding language and it applies machine learning technics which I have learnt last semester. My goal is to improve the algorithm and help it make better prediction and playlist.
